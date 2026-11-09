@@ -1,3 +1,14 @@
+## v1.2.21 - 2026-11-9
+
+### Fixes
+* Added a debounce delay to visitation and appointment searches to avoid sending a request on every keystroke.
+* Fixed the assessment save behavior to update only the current visitation without refreshing the entire page.
+* Fixed validation errors related to `visitation_id`, `appointment_id`, and `order_id`.
+* Added a loading indicator when completing a visitation.
+* Fixed the default register assignment for users when processing payments.
+* Fixed an issue where saving an appointment without creating an invoice failed when the same appointment was opened in multiple tabs.
+* Fixed the medical history notes field by increasing the maximum allowed length from 255 characters.
+
 ## v1.2.20 - 2026-10-27
 
 ### Fixes
