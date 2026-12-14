@@ -1,3 +1,17 @@
+## v1.2.22 - 2026-12-12
+
+### Fixes
+* Fix an issue with treatment plans when applying a template on the Assessment page.
+* Fix an issue with health information.
+### Features
+* Automatically populate default health information from previous visitations or appointments on the Appointments and Visitations pages.
+* Set default treatment plan session number and session interval based on each clinic's settings.
+* Added support for health information templates.
+* View Clinic visitation count to This clinic.
+* view the patient's address on the assessment page.
+* Added a visitation status filter on the appointment pages to filter by completed visitation orders.
+* Display the remaining sessions and planned visitations in the treatment plan.
+
 ## v1.2.21 - 2026-11-9
 
 ### Fixes
