@@ -1,3 +1,16 @@
+## v1.2.23 - 2026-12-25
+
+### Features
+* Add the option to print invoices when adding a payment on the Invoices page.
+* Add the ability to print orders from the Assessment page.
+* Add the ability to upload a welcome page image, configurable alongside the login logo in settings.
+* Add Assessment Tabs management.
+* Add a filter option to Health Information to display either Filled or All fields.
+
+### Fixes
+* Remove General Discount and General Extra Charge.
+* Fix an issue where the customized login logo was being replaced on mobile devices.
+
 ## v1.2.22 - 2026-12-12
 
 ### Fixes

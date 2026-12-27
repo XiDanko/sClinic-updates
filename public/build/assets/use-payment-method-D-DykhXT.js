@@ -1,0 +1,1 @@
+import{r as e,i as s}from"./main-BQ6pfNv5.js";const t=e([]),o=async()=>{const{data:a}=await s.get("/api/payment-methods/list");t.value=a.data};function i(){return{fetchPaymentMethods:o,paymentMethods:t}}export{i as u};
